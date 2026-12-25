@@ -1,4 +1,4 @@
-# ** CNN Waste Detection ♻️
+# ** Waste Detection(Computer vision) ♻️
 
 A waste detection project built using YOLO11 to identify waste objects in images. It compares two approaches: training from scratch and transfer learning.
 
